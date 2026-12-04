@@ -1,0 +1,7 @@
+# Sample threat intelligence. Columns: indicator (IP or CIDR), severity, description.
+# Uses documentation-reserved address ranges (RFC 5737 / RFC 3849) only.
+indicator,severity,description
+203.0.113.45,high,Reported SSH brute-force source (sample feed)
+203.0.113.80,critical,Malware staging server hosting PowerShell payloads (sample feed)
+198.51.100.0/24,medium,Hosting range associated with credential scanning (sample feed)
+2001:db8::45,medium,IPv6 scanner seen across multiple honeypots (sample feed)

@@ -1,0 +1,30 @@
+Investigate the following potential incident made of correlated alerts.
+
+INCIDENT
+$incident
+
+ALERTS
+$alerts
+
+TIMELINE (observed log events, reference format [E<id>])
+$timeline
+
+MITRE ATT&CK TECHNIQUES MAPPED BY THE DETECTION RULES
+$mitre
+
+KNOWLEDGE BASE CONTEXT (reference format [K<n>]; may be empty)
+$knowledge
+
+Return JSON with exactly these keys:
+{
+  "executive_summary": "short summary for a manager, stating clearly what is observed versus suspected",
+  "observed_evidence": [{"statement": "a fact visible in the timeline", "event_refs": [<event ids>]}],
+  "hypotheses": [{"statement": "possible attacker objective or sequence, NOT proven", "confidence": "low|medium|high", "supporting_refs": [<event ids>]}],
+  "attack_stages": ["ordered stages that the evidence suggests, e.g. Credential Access -> Execution"],
+  "benign_explanations": ["plausible legitimate causes"],
+  "recommended_actions": ["prioritised containment and investigation actions"],
+  "open_questions": ["what is still unknown and which data would answer it"],
+  "assessment": "needs_investigation|likely_benign|suspicious|likely_malicious",
+  "confidence": "low|medium|high",
+  "knowledge_refs": ["K1"]
+}

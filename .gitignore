@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.env
+logs/
+/reports/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/chroma/
+.claude/settings.local.json

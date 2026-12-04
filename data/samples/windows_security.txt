@@ -1,0 +1,178 @@
+Event[0]:
+  Log Name: Security
+  Source: Microsoft-Windows-Security-Auditing
+  Date: 2026-11-29T14:20:01.4410000Z
+  Event ID: 4625
+  Task: Logon
+  Level: Information
+  Opcode: Info
+  Keyword: Audit Failure
+  User: N/A
+  User Name: N/A
+  Computer: DC-01.corp.example
+  Description:
+An account failed to log on.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			10
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		backup_admin
+	Account Domain:		CORP
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006D
+	Sub Status:		0xC000006A
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	192.0.2.77
+	Source Port:		0
+
+Event[1]:
+  Log Name: Security
+  Source: Microsoft-Windows-Security-Auditing
+  Date: 2026-11-29T14:20:04.9120000Z
+  Event ID: 4625
+  Task: Logon
+  Level: Information
+  Opcode: Info
+  Keyword: Audit Failure
+  User: N/A
+  User Name: N/A
+  Computer: DC-01.corp.example
+  Description:
+An account failed to log on.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			10
+
+Account For Which Logon Failed:
+	Security ID:		S-1-0-0
+	Account Name:		backup_admin
+	Account Domain:		CORP
+
+Failure Information:
+	Failure Reason:		Unknown user name or bad password.
+	Status:			0xC000006D
+	Sub Status:		0xC000006A
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	192.0.2.77
+	Source Port:		0
+
+Event[2]:
+  Log Name: Security
+  Source: Microsoft-Windows-Security-Auditing
+  Date: 2026-11-29T14:20:09.0030000Z
+  Event ID: 4740
+  Task: User Account Management
+  Level: Information
+  Opcode: Info
+  Keyword: Audit Success
+  User: N/A
+  User Name: N/A
+  Computer: DC-01.corp.example
+  Description:
+A user account was locked out.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		DC-01$
+	Account Domain:		CORP
+	Logon ID:		0x3E7
+
+Account That Was Locked Out:
+	Security ID:		S-1-5-21-3623811015-3361044348-30300820-1150
+	Account Name:		backup_admin
+
+Additional Information:
+	Caller Computer Name:	DC-01
+
+Event[3]:
+  Log Name: Security
+  Source: Microsoft-Windows-Security-Auditing
+  Date: 2026-11-29T15:02:44.1180000Z
+  Event ID: 4624
+  Task: Logon
+  Level: Information
+  Opcode: Info
+  Keyword: Audit Success
+  User: N/A
+  User Name: N/A
+  Computer: DC-01.corp.example
+  Description:
+An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		DC-01$
+	Account Domain:		CORP
+	Logon ID:		0x3E7
+
+Logon Information:
+	Logon Type:		2
+
+New Logon:
+	Security ID:		S-1-5-21-3623811015-3361044348-30300820-1107
+	Account Name:		mlopez
+	Account Domain:		CORP
+	Logon ID:		0x9C1D02
+
+Process Information:
+	Process ID:		0x2c4
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Network Information:
+	Workstation Name:	DC-01
+	Source Network Address:	127.0.0.1
+	Source Port:		0
+
+Event[4]:
+  Log Name: Security
+  Source: Microsoft-Windows-Security-Auditing
+  Date: 2026-11-29T15:04:10.5520000Z
+  Event ID: 4688
+  Task: Process Creation
+  Level: Information
+  Opcode: Info
+  Keyword: Audit Success
+  User: N/A
+  User Name: N/A
+  Computer: DC-01.corp.example
+  Description:
+A new process has been created.
+
+Creator Subject:
+	Security ID:		S-1-5-21-3623811015-3361044348-30300820-1107
+	Account Name:		mlopez
+	Account Domain:		CORP
+	Logon ID:		0x9C1D02
+
+Process Information:
+	New Process ID:		0x1b38
+	New Process Name:	C:\Windows\System32\ntdsutil.exe
+	Creator Process Name:	C:\Windows\System32\cmd.exe
+	Process Command Line:	ntdsutil "ac i ntds" "ifm" "create full c:\temp\ntds" q q
+
+Event[5]:
+  Log Name: Security
+  Source: Microsoft-Windows-Security-Auditing
+  Date: 2026-11-29T15:10:00.0000000Z
+  Task: Logon
+  Computer: DC-01.corp.example
+  Description:
+This block is malformed: it has no Event ID line and must be reported as a parse error.

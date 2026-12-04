@@ -1,0 +1,7 @@
+{"__REALTIME_TIMESTAMP": "1795853695000000", "_HOSTNAME": "db01", "SYSLOG_IDENTIFIER": "sshd", "_PID": "1502", "PRIORITY": "6", "MESSAGE": "Failed password for postgres from 198.51.100.200 port 41022 ssh2"}
+{"__REALTIME_TIMESTAMP": "1795853698000000", "_HOSTNAME": "db01", "SYSLOG_IDENTIFIER": "sshd", "_PID": "1504", "PRIORITY": "6", "MESSAGE": "Failed password for postgres from 198.51.100.200 port 41030 ssh2"}
+{"__REALTIME_TIMESTAMP": "1795853701000000", "_HOSTNAME": "db01", "SYSLOG_IDENTIFIER": "sshd", "_PID": "1506", "PRIORITY": "6", "MESSAGE": "Invalid user test from 198.51.100.200 port 41044"}
+{"__REALTIME_TIMESTAMP": "1795853760000000", "_HOSTNAME": "db01", "SYSLOG_IDENTIFIER": "sshd", "_PID": "1530", "PRIORITY": "6", "MESSAGE": "Accepted publickey for dbadmin from 10.20.0.31 port 51515 ssh2: RSA SHA256:Xk2mPq9rT4vW7yZ1aB3cD5eF8gH0iJ2kL4mN6oP8qR0"}
+{"__REALTIME_TIMESTAMP": "1795853770000000", "_HOSTNAME": "db01", "SYSLOG_IDENTIFIER": "sudo", "PRIORITY": "5", "MESSAGE": "dbadmin : TTY=pts/2 ; PWD=/home/dbadmin ; USER=root ; COMMAND=/usr/bin/systemctl restart postgresql"}
+{"__REALTIME_TIMESTAMP": "1795853800000000", "_HOSTNAME": "db01", "SYSLOG_IDENTIFIER": "sshd", "_PID": "1540", "MESSAGE": "Failed password for root from 198.51.100.200 port 41090 ssh2"
+{"source_type": "linux", "timestamp": "2026-11-28T08:20:00Z", "host": "vpn-gw01", "process_name": "openvpn", "message": "Failed password for contractor7 from 192.0.2.140 port 1194"}

@@ -1,0 +1,23 @@
+Analyse the following security alert.
+
+ALERT
+$alert
+
+EVIDENCE EVENTS (reference format [E<id>])
+$events
+
+KNOWLEDGE BASE CONTEXT (reference format [K<n>]; may be empty)
+$knowledge
+
+Return JSON with exactly these keys:
+{
+  "summary": "two or three sentences explaining the alert in plain language",
+  "why_suspicious": ["reasons this activity is suspicious, each tied to the evidence"],
+  "observed_evidence": [{"statement": "a fact visible in the events", "event_refs": [<event ids>]}],
+  "hypotheses": [{"statement": "a possible interpretation that is NOT proven", "confidence": "low|medium|high"}],
+  "benign_explanations": ["plausible legitimate causes"],
+  "investigation_steps": ["concrete next steps for the analyst"],
+  "assessment": "needs_investigation|likely_benign|suspicious|likely_malicious",
+  "confidence": "low|medium|high",
+  "knowledge_refs": ["K1"]
+}
